@@ -1,0 +1,33 @@
+{
+  "name": "安时智护 · 可交互原型",
+  "short_name": "安时智护",
+  "description": "智能药盒 APP 可交互原型：首次启用、服药提醒、漏服处理、库存补药、协助者、设备与一键呼救。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F8FE",
+  "theme_color": "#2E6BFF",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

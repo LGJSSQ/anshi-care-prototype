@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2E6BFF">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="安时智护">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>安时智护 · 可交互原型</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="screens.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="stage" id="stage">
+  <main class="stage-main">
+    <header class="stage-head">
+      <div class="stage-kicker">ANSHI CARE · INTERACTIVE PROTOTYPE</div>
+      <div class="stage-title">安时智护 <span>可交互原型</span></div>
+      <p class="stage-desc">像使用真实 App 一样点击：从一次扫码绑定，到一次按时服药、一次漏服处理和一键呼救。所有数据均为演示数据，不会连接真实药盒。</p>
+    </header>
+    <div class="device-fit" id="deviceFit">
+      <div class="device" id="device">
+        <div class="phone-view" id="phoneHost"></div>
+        <div id="toastHost" aria-live="polite"></div>
+        <div id="sheetHost"></div>
+      </div>
+    </div>
+    <div class="stage-foot">20 屏高保真 UI · 本地可交互原型 · 演示数据均为虚构</div>
+  </main>
+  <aside class="console" id="console" aria-label="演示控制台"></aside>
+  <button class="demo-fab" id="demoFab" data-action="toggle-console" type="button">演示台</button>
+  <div class="console-scrim" id="consoleScrim" data-action="toggle-console"></div>
+</div>
+<script src="icons.js"></script>
+<script src="app-core.js"></script>
+<script src="views-onboarding.js"></script>
+<script src="views-plan.js"></script>
+<script src="views-daily.js"></script>
+<script src="views-family.js"></script>
+<script src="views-safety.js"></script>
+<script src="app-boot.js"></script>
+</body>
+</html>
